@@ -134,7 +134,7 @@ def fetch_metrics() -> dict:
         "upstream_repo_count": len(upstream_repos),
         "languages": languages,
         "recent_prs": upstream_prs[:5],
-        "all_prs": upstream_prs[:12],
+        "all_prs": upstream_prs[:20],
         "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
     }
 

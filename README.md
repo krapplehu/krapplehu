@@ -38,6 +38,14 @@ I build free-forever game and cloud hosting at **[pingless.org](https://pingless
 <!-- UPSTREAM_PRS:START -->
 | Repository | Pull Request | Status |
 | --- | --- | --- |
+| `gin-gonic/gin` | [#4974: fix(render): pass r.Data instead of &r.Data to bson.Marshal](https://github.com/gin-gonic/gin/pull/4974) | ![Open](https://img.shields.io/badge/open-238636?style=flat-square) |
+| `fatedier/frp` | [#5664: fix(vhost): run checkAuth before successHook](https://github.com/fatedier/frp/pull/5664) | ![Open](https://img.shields.io/badge/open-238636?style=flat-square) |
+| `restic/restic` | [#22268: forget: map keep reasons by snapshot ID instead of list index](https://github.com/restic/restic/pull/22268) | ![Open](https://img.shields.io/badge/open-238636?style=flat-square) |
+| `prometheus/alertmanager` | [#5852: notify/slack: return error when template rendering fails](https://github.com/prometheus/alertmanager/pull/5852) | ![Open](https://img.shields.io/badge/open-238636?style=flat-square) |
+| `labstack/echo` | [#3275: fix(middleware): restore response writer after gzip compression](https://github.com/labstack/echo/pull/3275) | ![Open](https://img.shields.io/badge/open-238636?style=flat-square) |
+| `goreleaser/goreleaser` | [#7409: fix(nfpm): preserve Goarm64 and Target on package artifacts](https://github.com/goreleaser/goreleaser/pull/7409) | ![Open](https://img.shields.io/badge/open-238636?style=flat-square) |
+| `itzg/mc-router` | [#686: fix: clear default route on removal/reset and lock GetDefaultRoute](https://github.com/itzg/mc-router/pull/686) | ![Open](https://img.shields.io/badge/open-238636?style=flat-square) |
+| `rclone/rclone` | [#10608: fs/accounting: fix data races on Transfer.acc](https://github.com/rclone/rclone/pull/10608) | ![Open](https://img.shields.io/badge/open-238636?style=flat-square) |
 | `bpg/terraform-provider-proxmox` | [#3439: fix(file): detect source_file changes in fileRead](https://github.com/bpg/terraform-provider-proxmox/pull/3439) | ![Open](https://img.shields.io/badge/open-238636?style=flat-square) |
 | `traefik/traefik` | [#14526: Replace full path in ingress-nginx rewrite-target middleware](https://github.com/traefik/traefik/pull/14526) | ![Open](https://img.shields.io/badge/open-238636?style=flat-square) |
 | `influxdata/telegraf` | [#20422: fix(parsers.xpath): Parse fields_int values as 64-bit integers](https://github.com/influxdata/telegraf/pull/20422) | ![Open](https://img.shields.io/badge/open-238636?style=flat-square) |

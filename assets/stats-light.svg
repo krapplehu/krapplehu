@@ -19,11 +19,11 @@
     <!-- 3 metric boxes -->
     <g transform="translate(20, 52)">
       <rect x="0" y="0" width="98" height="64" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="0.9"/>
-      <text x="49" y="30" text-anchor="middle" class="sans" font-size="24" font-weight="800" fill="#0f172a">5</text>
+      <text x="49" y="30" text-anchor="middle" class="sans" font-size="24" font-weight="800" fill="#0f172a">13</text>
       <text x="49" y="49" text-anchor="middle" class="mono" font-size="9.5" fill="#64748b">UPSTREAM PRs</text>
 
       <rect x="109" y="0" width="98" height="64" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="0.9"/>
-      <text x="158" y="30" text-anchor="middle" class="sans" font-size="24" font-weight="800" fill="#059669">5</text>
+      <text x="158" y="30" text-anchor="middle" class="sans" font-size="24" font-weight="800" fill="#059669">13</text>
       <text x="158" y="49" text-anchor="middle" class="mono" font-size="9.5" fill="#64748b">OSS PROJECTS</text>
 
       <rect x="218" y="0" width="98" height="64" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="0.9"/>
@@ -36,58 +36,58 @@
     <g transform="translate(20, 152)">
       <rect x="0" y="0" width="310" height="8" rx="4" fill="#e2e8f0"/>
       <g clip-path="url(#langClip)">
-        <rect x="0.0" y="0" width="155.0" height="8" fill="#00ADD8"/><rect x="155.0" y="0" width="117.8" height="8" fill="#3178C6"/><rect x="272.8" y="0" width="37.2" height="8" fill="#8892BF"/>
+        <rect x="0.0" y="0" width="207.7" height="8" fill="#00ADD8"/><rect x="207.7" y="0" width="55.8" height="8" fill="#3178C6"/><rect x="263.5" y="0" width="27.9" height="8" fill="#3572A5"/><rect x="291.4" y="0" width="18.6" height="8" fill="#8892BF"/>
       </g>
-      <circle cx="4.0" cy="24" r="3.5" fill="#00ADD8"/><text x="12.0" y="27.5" class="mono" font-size="10" fill="#334155">Go 50%</text><circle cx="61.8" cy="24" r="3.5" fill="#3178C6"/><text x="69.8" y="27.5" class="mono" font-size="10" fill="#334155">TypeScript 38%</text><circle cx="170.0" cy="24" r="3.5" fill="#8892BF"/><text x="178.0" y="27.5" class="mono" font-size="10" fill="#334155">PHP 12%</text>
+      <circle cx="4.0" cy="24" r="3.5" fill="#00ADD8"/><text x="12.0" y="27.5" class="mono" font-size="10" fill="#334155">Go 67%</text><circle cx="61.8" cy="24" r="3.5" fill="#3178C6"/><text x="69.8" y="27.5" class="mono" font-size="10" fill="#334155">TypeScript 18%</text><circle cx="170.0" cy="24" r="3.5" fill="#3572A5"/><text x="178.0" y="27.5" class="mono" font-size="10" fill="#334155">Python 9%</text><circle cx="246.7" cy="24" r="3.5" fill="#8892BF"/><text x="254.7" y="27.5" class="mono" font-size="10" fill="#334155">PHP 6%</text>
     </g>
 
-    <text x="20" y="203" class="mono" font-size="9.5" fill="#64748b">Auto-updated · 2026-12-13 11:15 UTC</text>
+    <text x="20" y="203" class="mono" font-size="9.5" fill="#64748b">Auto-updated · 2026-12-13 11:19 UTC</text>
   </g>
 
   <!-- Right Panel: Live Upstream PR Feed -->
   <g transform="translate(394, 18)">
     <rect x="0" y="0" width="486" height="216" rx="10" fill="#f8fafc" stroke="#d0d7de" stroke-width="1"/>
     <text x="18" y="28" class="mono" font-size="11" font-weight="700" fill="#64748b" letter-spacing="0.8">RECENT UPSTREAM PULL REQUESTS</text>
-    <text x="468" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#059669">5 open · 0 merged</text>
+    <text x="468" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#059669">13 open · 0 merged</text>
     <line x1="18" y1="39" x2="468" y2="39" stroke="#e2e8f0" stroke-width="1"/>
       <g>
         <rect x="18" y="46" width="52" height="17" rx="4" fill="#d1fae5"/>
         <text x="44" y="58" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#065f46">OPEN</text>
-        <text x="80" y="57" class="mono" font-size="11" font-weight="600" fill="#0f172a">bpg/terraform-provider-proxmox</text>
-        <text x="468" y="57" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#0284c7">#3439</text>
-        <text x="80" y="71" class="sans" font-size="10.5" fill="#64748b">fix(file): detect source_file changes in fileRead</text>
+        <text x="80" y="57" class="mono" font-size="11" font-weight="600" fill="#0f172a">gin-gonic/gin</text>
+        <text x="468" y="57" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#0284c7">#4974</text>
+        <text x="80" y="71" class="sans" font-size="10.5" fill="#64748b">fix(render): pass r.Data instead of &amp;r.Data to bson.Marsh…</text>
         <line x1="18" y1="78" x2="468" y2="78" stroke="#e2e8f0" stroke-width="0.8"/>
       </g>
       <g>
         <rect x="18" y="80" width="52" height="17" rx="4" fill="#d1fae5"/>
         <text x="44" y="92" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#065f46">OPEN</text>
-        <text x="80" y="91" class="mono" font-size="11" font-weight="600" fill="#0f172a">traefik/traefik</text>
-        <text x="468" y="91" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#0284c7">#14526</text>
-        <text x="80" y="105" class="sans" font-size="10.5" fill="#64748b">Replace full path in ingress-nginx rewrite-target middlew…</text>
+        <text x="80" y="91" class="mono" font-size="11" font-weight="600" fill="#0f172a">fatedier/frp</text>
+        <text x="468" y="91" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#0284c7">#5664</text>
+        <text x="80" y="105" class="sans" font-size="10.5" fill="#64748b">fix(vhost): run checkAuth before successHook</text>
         <line x1="18" y1="112" x2="468" y2="112" stroke="#e2e8f0" stroke-width="0.8"/>
       </g>
       <g>
         <rect x="18" y="114" width="52" height="17" rx="4" fill="#d1fae5"/>
         <text x="44" y="126" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#065f46">OPEN</text>
-        <text x="80" y="125" class="mono" font-size="11" font-weight="600" fill="#0f172a">influxdata/telegraf</text>
-        <text x="468" y="125" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#0284c7">#20422</text>
-        <text x="80" y="139" class="sans" font-size="10.5" fill="#64748b">fix(parsers.xpath): Parse fields_int values as 64-bit int…</text>
+        <text x="80" y="125" class="mono" font-size="11" font-weight="600" fill="#0f172a">restic/restic</text>
+        <text x="468" y="125" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#0284c7">#22268</text>
+        <text x="80" y="139" class="sans" font-size="10.5" fill="#64748b">forget: map keep reasons by snapshot ID instead of list i…</text>
         <line x1="18" y1="146" x2="468" y2="146" stroke="#e2e8f0" stroke-width="0.8"/>
       </g>
       <g>
         <rect x="18" y="148" width="52" height="17" rx="4" fill="#d1fae5"/>
         <text x="44" y="160" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#065f46">OPEN</text>
-        <text x="80" y="159" class="mono" font-size="11" font-weight="600" fill="#0f172a">pterodactyl/panel</text>
-        <text x="468" y="159" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#0284c7">#7344</text>
-        <text x="80" y="173" class="sans" font-size="10.5" fill="#64748b">fix(console): prevent browser translation crash in server…</text>
+        <text x="80" y="159" class="mono" font-size="11" font-weight="600" fill="#0f172a">prometheus/alertmanager</text>
+        <text x="468" y="159" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#0284c7">#5852</text>
+        <text x="80" y="173" class="sans" font-size="10.5" fill="#64748b">notify/slack: return error when template rendering fails</text>
         <line x1="18" y1="180" x2="468" y2="180" stroke="#e2e8f0" stroke-width="0.8"/>
       </g>
       <g>
         <rect x="18" y="182" width="52" height="17" rx="4" fill="#d1fae5"/>
         <text x="44" y="194" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#065f46">OPEN</text>
-        <text x="80" y="193" class="mono" font-size="11" font-weight="600" fill="#0f172a">henrygd/beszel</text>
-        <text x="468" y="193" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#0284c7">#3036</text>
-        <text x="80" y="207" class="sans" font-size="10.5" fill="#64748b">fix(hub): reset failed ZFS fetch cooldown on WebSocket re…</text>
+        <text x="80" y="193" class="mono" font-size="11" font-weight="600" fill="#0f172a">labstack/echo</text>
+        <text x="468" y="193" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#0284c7">#3275</text>
+        <text x="80" y="207" class="sans" font-size="10.5" fill="#64748b">fix(middleware): restore response writer after gzip compr…</text>
         
       </g>
   </g>
