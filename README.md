@@ -60,7 +60,7 @@
 | Repository | Pull Request | Status |
 | --- | --- | --- |
 | `gin-gonic/gin` | [#4974: fix(render): pass r.Data instead of &r.Data to bson.Marshal](https://github.com/gin-gonic/gin/pull/4974) | `open` |
-| `fatedier/frp` | [#5664: fix(vhost): run checkAuth before successHook](https://github.com/fatedier/frp/pull/5664) | `open` |
+| `fatedier/frp` | [#5664: fix(vhost): run checkAuth before successHook](https://github.com/fatedier/frp/pull/5664) | `merged` |
 | `restic/restic` | [#22268: forget: map keep reasons by snapshot ID instead of list index](https://github.com/restic/restic/pull/22268) | `open` |
 | `prometheus/alertmanager` | [#5852: notify/slack: return error when template rendering fails](https://github.com/prometheus/alertmanager/pull/5852) | `open` |
 | `labstack/echo` | [#3275: fix(middleware): restore response writer after gzip compression](https://github.com/labstack/echo/pull/3275) | `open` |
@@ -71,7 +71,7 @@
 | `traefik/traefik` | [#14526: Replace full path in ingress-nginx rewrite-target middleware](https://github.com/traefik/traefik/pull/14526) | `open` |
 | `influxdata/telegraf` | [#20422: fix(parsers.xpath): Parse fields_int values as 64-bit integers](https://github.com/influxdata/telegraf/pull/20422) | `open` |
 | `pterodactyl/panel` | [#7344: fix(console): prevent browser translation crash in server stats](https://github.com/pterodactyl/panel/pull/7344) | `open` |
-| `henrygd/beszel` | [#3036: fix(hub): reset failed ZFS fetch cooldown on WebSocket reconnect](https://github.com/henrygd/beszel/pull/3036) | `open` |
+| `henrygd/beszel` | [#3036: fix(hub): reset failed ZFS fetch cooldown on WebSocket reconnect](https://github.com/henrygd/beszel/pull/3036) | `merged` |
 <!-- UPSTREAM_PRS:END -->
 
 </details>
