@@ -67,7 +67,7 @@
 | `goreleaser/goreleaser` | [#7409: fix(nfpm): preserve Goarm64 and Target on package artifacts](https://github.com/goreleaser/goreleaser/pull/7409) | `open` |
 | `itzg/mc-router` | [#686: fix: clear default route on removal/reset and lock GetDefaultRoute](https://github.com/itzg/mc-router/pull/686) | `open` |
 | `rclone/rclone` | [#10608: fs/accounting: fix data races on Transfer.acc](https://github.com/rclone/rclone/pull/10608) | `open` |
-| `bpg/terraform-provider-proxmox` | [#3439: fix(file): detect source_file changes in fileRead](https://github.com/bpg/terraform-provider-proxmox/pull/3439) | `open` |
+| `bpg/terraform-provider-proxmox` | [#3439: fix(file)!: replace the file when its `source_file` changes](https://github.com/bpg/terraform-provider-proxmox/pull/3439) | `merged` |
 | `traefik/traefik` | [#14526: Replace full path in ingress-nginx rewrite-target middleware](https://github.com/traefik/traefik/pull/14526) | `open` |
 | `influxdata/telegraf` | [#20422: fix(parsers.xpath): Parse fields_int values as 64-bit integers](https://github.com/influxdata/telegraf/pull/20422) | `open` |
 | `pterodactyl/panel` | [#7344: fix(console): prevent browser translation crash in server stats](https://github.com/pterodactyl/panel/pull/7344) | `open` |
