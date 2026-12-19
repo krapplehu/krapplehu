@@ -63,7 +63,7 @@
 | `fatedier/frp` | [#5664: fix(vhost): run checkAuth before successHook](https://github.com/fatedier/frp/pull/5664) | `merged` |
 | `restic/restic` | [#22268: forget: map keep reasons by snapshot ID instead of list index](https://github.com/restic/restic/pull/22268) | `open` |
 | `prometheus/alertmanager` | [#5852: notify/slack: return error when template rendering fails](https://github.com/prometheus/alertmanager/pull/5852) | `open` |
-| `labstack/echo` | [#3275: fix(middleware): restore response writer after gzip compression](https://github.com/labstack/echo/pull/3275) | `open` |
+| `labstack/echo` | [#3275: fix(middleware): restore response writer after gzip compression](https://github.com/labstack/echo/pull/3275) | `merged` |
 | `goreleaser/goreleaser` | [#7409: fix(nfpm): preserve Goarm64 and Target on package artifacts](https://github.com/goreleaser/goreleaser/pull/7409) | `open` |
 | `itzg/mc-router` | [#686: fix: clear default route on removal/reset and lock GetDefaultRoute](https://github.com/itzg/mc-router/pull/686) | `open` |
 | `rclone/rclone` | [#10608: fs/accounting: fix data races on Transfer.acc](https://github.com/rclone/rclone/pull/10608) | `open` |
